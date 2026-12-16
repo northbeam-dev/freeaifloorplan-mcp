@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.freeaifloorplan/freeaifloorplan-mcp",
+  "title": "FreeAIFloorPlan CAD, Clearance & DXF MCP",
+  "description": "Free, zero-API-key MCP server for Imperial/Metric room area validation, IRC/ADA residential hallway and doorway clearance checks, and AutoCAD DXF layer manifests.",
+  "version": "1.0.0",
+  "websiteUrl": "https://freeaifloorplan.com",
+  "repository": {
+    "url": "https://github.com/northbeam-dev/freeaifloorplan-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "freeaifloorplan-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

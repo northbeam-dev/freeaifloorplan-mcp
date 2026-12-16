@@ -1,0 +1,49 @@
+{
+  "name": "freeaifloorplan-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.freeaifloorplan/freeaifloorplan-mcp",
+  "description": "Free, zero-API-key, zero-dependency, read-only MCP server for room area Imperial/Metric conversion and IRC validation, residential hallway/doorway clearance checks, and AutoCAD DXF layer schedules.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "freeaifloorplan-mcp": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "floor-plan",
+    "architecture",
+    "cad",
+    "dxf",
+    "irc-code",
+    "ada-clearance",
+    "room-area",
+    "adu",
+    "barndominium",
+    "freeaifloorplan"
+  ],
+  "homepage": "https://freeaifloorplan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/northbeam-dev/freeaifloorplan-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/northbeam-dev/freeaifloorplan-mcp/issues"
+  },
+  "author": "FreeAIFloorPlan (https://freeaifloorplan.com)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node scripts/e2e-stdio.js"
+  }
+}
