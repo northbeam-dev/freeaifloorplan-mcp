@@ -4,6 +4,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
 
+[![freeaifloorplan-mcp MCP server](https://glama.ai/mcp/servers/northbeam-dev/freeaifloorplan-mcp/badges/card.svg)](https://glama.ai/mcp/servers/northbeam-dev/freeaifloorplan-mcp)
+
 A lightweight, **free, zero-API-key, zero-dependency, read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for architects, builders, ADU/barndominium planners, and homeowners working on 2D floor plans and CAD exports.
 
 Built and maintained by [FreeAIFloorPlan](https://freeaifloorplan.com).
@@ -100,6 +102,10 @@ npm run test:e2e
 - Sketch and Image to Floor Plan: [https://freeaifloorplan.com/ai-floor-plan-from-image](https://freeaifloorplan.com/ai-floor-plan-from-image)
 - Room Area Calculator: [https://freeaifloorplan.com/calculator/room-area-calculator](https://freeaifloorplan.com/calculator/room-area-calculator)
 - Standard Room Sizes and Dimensions Chart: [https://freeaifloorplan.com/guides/standard-room-sizes-and-dimensions-chart](https://freeaifloorplan.com/guides/standard-room-sizes-and-dimensions-chart)
+
+## Glama Directory Listing
+
+Browse tools, inspect the Glama quality score, or test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [freeaifloorplan-mcp Glama server page](https://glama.ai/mcp/servers/northbeam-dev/freeaifloorplan-mcp).
 
 ## License
 
